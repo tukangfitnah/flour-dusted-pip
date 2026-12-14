@@ -9,6 +9,7 @@ Standard library only. No network, no randomness, no clock: two runs
 produce the same file, byte for byte.
 """
 
+# Pip's first-loaf moment: flour on his cheeks, triumph in his grip, sourdough held high.
 import os
 import shutil
 
